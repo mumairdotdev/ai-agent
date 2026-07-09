@@ -7,6 +7,8 @@ from config import MAX_ITERS
 from prompts import system_prompt
 from call_function import available_functions, call_function
 
+import utils.transport
+import utils.session
 def generate_content(client: OpenAI, messages: list, args: argparse.Namespace) -> str | None:
     response = client.chat.completions.create(
         model="openrouter/free",
